@@ -213,8 +213,7 @@ Notebook 界面主要包含以下两个关键元素：
 #### 7.6.3 绘制含标准差的对比图
 
 在同一画布中绘制利润和收入的变化趋势，并添加标准差带以反映数据波动范围。
-<img width="1253" height="567" alt="image" src="https://github.com/user-attachments/assets/6b70a9fd-d419-4224-a971-b3f845792353" />
-
+<img width="1144" height="546" alt="image" src="https://github.com/user-attachments/assets/f8c9e286-bff4-4946-b966-38a86689076a" />
 
 
 ---
