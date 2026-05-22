@@ -58,13 +58,8 @@ Notebook 界面主要包含以下两个关键元素：
 <img width="1907" height="762" alt="4b44ccc6c3b21850a270cf352b089a83" src="https://github.com/user-attachments/assets/f0533159-e99f-4c35-a59e-e703241786e8" />
 
 
-### 4.3 Markdown Cell 使用
 
-新建一个 Cell，使用快捷键将其转换为 Markdown Cell，输入 Markdown 格式文本后执行，观察渲染后的显示效果。
-
-**【截图9：Markdown 渲染前后对比效果】**
-
-### 4.4 常用快捷键
+### 4.3 常用快捷键
 
 **命令模式**（按 `Esc` 进入）
 
@@ -86,7 +81,9 @@ Notebook 界面主要包含以下两个关键元素：
 | `Tab` | 代码补全 |
 | `Ctrl + /` | 注释/取消注释 |
 
-**【截图10：按 H 键后显示的快捷键帮助面板】**
+
+<img width="1358" height="975" alt="image" src="https://github.com/user-attachments/assets/4f201d98-30e4-4ca0-a95c-8d11f27ce210" />
+
 
 **【截图11：Cell 分割前后对比】**
 
@@ -97,20 +94,17 @@ Notebook 界面主要包含以下两个关键元素：
 ### 5.1 验证内核状态延续性
 
 在第一个 Cell 中定义变量和函数并执行，然后在第二个 Cell 中使用这些变量和函数，观察是否能正常调用。
+<img width="1276" height="289" alt="image" src="https://github.com/user-attachments/assets/a97604ac-1ea6-4366-b1ba-783b0019bdf7" />
 
-**【截图12：跨 Cell 调用变量和函数的执行结果】**
 
-### 5.2 重启内核
 
-点击菜单栏 **Kernel > Restart**，观察之前定义的变量是否被清空。
 
-**【截图13：Kernel 菜单选项界面】**
-
-### 5.3 关闭内核
+### 5.2 关闭内核
 
 在浏览器中关闭 Notebook 页面并不代表内核已停止。正确关闭方式为：**File > Close and Halt** 或 **Kernel > Shutdown**。
 
-**【截图14：File 菜单中的 Close and Halt 选项】**
+<img width="1663" height="980" alt="image" src="https://github.com/user-attachments/assets/37523f83-a1b1-4a7f-abae-4dfd109c36a7" />
+
 
 ---
 
@@ -128,7 +122,9 @@ Notebook 界面主要包含以下两个关键元素：
 
 执行测试函数，输入一组待排序数字，验证排序结果是否正确。
 
-**【截图15：选择排序代码及运行结果】**
+<img width="1237" height="831" alt="image" src="https://github.com/user-attachments/assets/52bd423c-dc11-4866-9a72-35cfe033f335" />
+
+
 
 
 ---
@@ -177,15 +173,16 @@ Notebook 界面主要包含以下两个关键元素：
 #### 7.4.3 统计并可视化无效记录
 
 统计非数值记录的总数，并使用直方图按年份查看分布情况。
+<img width="1339" height="474" alt="image" src="https://github.com/user-attachments/assets/8293f3ae-d1e3-4b4d-ac2c-afb0bfbe435b" />
 
 
-**【截图22：无效记录按年份分布的直方图】**
 
 #### 7.4.4 删除无效记录
 
 删除 profit 列为非数值的记录，并将 profit 列转换为数值类型。
 
-**【截图23：数据清洗后的记录数和数据类型信息】**
+
+
 
 ### 7.5 数据分组统计
 
@@ -199,33 +196,25 @@ Notebook 界面主要包含以下两个关键元素：
 
 绘制 1955 年至 2005 年财富世界 500 强企业的平均利润变化趋势图。
 
+
+
 **【截图25：平均利润趋势图】**
 
 #### 7.6.2 绘制收入趋势图
 
 绘制同期平均收入的变化趋势图。
+<img width="1221" height="521" alt="image" src="https://github.com/user-attachments/assets/196450c6-e03e-46b2-9269-7126b12a26d7" />
+
 
 **【截图26：平均收入趋势图】**
+<img width="1144" height="546" alt="image" src="https://github.com/user-attachments/assets/f8c9e286-bff4-4946-b966-38a86689076a" />
+
 
 #### 7.6.3 绘制含标准差的对比图
 
 在同一画布中绘制利润和收入的变化趋势，并添加标准差带以反映数据波动范围。
+<img width="1253" height="567" alt="image" src="https://github.com/user-attachments/assets/6b70a9fd-d419-4224-a971-b3f845792353" />
 
 
 
 ---
-
-## 8. 实验总结
-
-### 8.1 实验成果
-
-| 序号 | 完成内容 |
-|:----:|----------|
-| 1 | Jupyter Notebook 的安装、启动和基本操作 |
-| 2 | Cell 类型切换和快捷键使用 |
-| 3 | Kernel 状态延续性和管理方法 |
-| 4 | 选择排序算法的 Python 实现 |
-| 5 | 数据加载、清洗、分组聚合的完整流程 |
-| 6 | 基于 matplotlib 的数据可视化图表绘制 |
-
-### 8.2 实验文件结构
