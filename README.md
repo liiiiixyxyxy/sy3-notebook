@@ -203,11 +203,13 @@ Notebook 界面主要包含以下两个关键元素：
 #### 7.6.2 绘制收入趋势图
 
 绘制同期平均收入的变化趋势图。
-<img width="1221" height="521" alt="image" src="https://github.com/user-attachments/assets/196450c6-e03e-46b2-9269-7126b12a26d7" />
+<img width="1113" height="543" alt="image" src="https://github.com/user-attachments/assets/cb4a8697-0b00-41e4-b621-1dfc103f9cef" />
+
 
 
 **【截图26：平均收入趋势图】**
-<img width="1144" height="546" alt="image" src="https://github.com/user-attachments/assets/f8c9e286-bff4-4946-b966-38a86689076a" />
+<img width="1131" height="558" alt="image" src="https://github.com/user-attachments/assets/655f3da0-2468-4d97-a0fc-66821d12d800" />
+
 
 
 #### 7.6.3 绘制含标准差的对比图
