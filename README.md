@@ -215,5 +215,6 @@ Notebook 界面主要包含以下两个关键元素：
 在同一画布中绘制利润和收入的变化趋势，并添加标准差带以反映数据波动范围。
 <img width="1144" height="546" alt="image" src="https://github.com/user-attachments/assets/f8c9e286-bff4-4946-b966-38a86689076a" />
 
+#### 7.6.4 绘制一张图同时画利润和收入
+<img width="1161" height="791" alt="image" src="https://github.com/user-attachments/assets/5482ab24-a8ec-47e7-8fa1-81bb10c775ce" />
 
----
